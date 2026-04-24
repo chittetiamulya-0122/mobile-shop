@@ -1,0 +1,22 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    background-color:pink;
+}
+
+h1{
+    color:darkblue;
+    font-size:40px;
+}
+
+p{
+    font-size:20px;
+}
+
+button{
+    padding:10px 20px;
+    background:red;
+    color:white;
+    border:none;
+    font-size:18px;
+}
